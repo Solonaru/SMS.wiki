@@ -1,1 +1,3 @@
-Welcome to the SMS wiki!
+# **Welcome to the SMS wiki!**
+***
+
